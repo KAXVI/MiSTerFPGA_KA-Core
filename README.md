@@ -75,7 +75,7 @@
 
 ## Game Support Features
 
- - As a support feature, the current gear can be displayed on the screen.\
+ - As a support feature, the current gear (HI/LOW) can be displayed on the screen.\
 When this feature is enabled, it is processed in the same way as a HUD.\
 This can be configured via the OSD (default is OFF=Manual).\
 　　<img src="docs\image\CHQ002.png" width="15%">
@@ -119,7 +119,7 @@ This can be configured via the OSD (default is OFF).\
 
 ## Game Support Features
 
- - As a support feature, the current gear can be displayed on the screen.\
+ - As a support feature, the current gear (HI/LOW) can be displayed on the screen.\
 When this feature is enabled, it is processed in the same way as a HUD.\
 This can be configured via the OSD (default is OFF=Manual).\
 　　<img src="docs\image\SCI002.png" width="15%">
