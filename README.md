@@ -1,6 +1,6 @@
 # MiSTerFPGA_KA-Core
 
-SCIのmra名を間違えてたので直しました。
+
 
 > [!CAUTION]
 > These arcade cores were created for personal use on MiSTerFPGA.
