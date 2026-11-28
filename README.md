@@ -1,5 +1,7 @@
 # MiSTerFPGA_KA-Core
 
+SCIのmra名を間違えてたので直しました。
+
 > [!CAUTION]
 > These arcade cores were created for personal use on MiSTerFPGA.
 
@@ -9,6 +11,7 @@
 - [NIGHT STRIKER](#night-striker-1989)
 - [CHASE H.Q.](#chase-hq-1988)
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
+- next
 
 　　　\
 　　　
