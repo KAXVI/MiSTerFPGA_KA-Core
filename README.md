@@ -1,7 +1,5 @@
 # MiSTerFPGA_KA-Core
 
-
-
 > [!CAUTION]
 > These arcade cores were created for personal use on MiSTerFPGA.
 
@@ -80,11 +78,11 @@
  - As a support feature, the current gear can be displayed on the screen.\
 When this feature is enabled, it is processed in the same way as a HUD.\
 This can be configured via the OSD (default is OFF=Manual).\
-　　<img src="docs\image\CHQ002.png" width="10%">
+　　<img src="docs\image\CHQ002.png" width="15%">
  - As a support feature, Automatic gear shifting is available.\
 When this feature is enabled, the system will automatically switch between LOW and HI gears based on your current speed.\
 This can be configured via the OSD (default is OFF).\
-　　<img src="docs\image\CHQ001.png" width="10%">
+　　<img src="docs\image\CHQ001.png" width="15%">
 
    
 > [!NOTE]
@@ -124,11 +122,11 @@ This can be configured via the OSD (default is OFF).\
  - As a support feature, the current gear can be displayed on the screen.\
 When this feature is enabled, it is processed in the same way as a HUD.\
 This can be configured via the OSD (default is OFF=Manual).\
-　　<img src="docs\image\SCI002.png" width="10%">
+　　<img src="docs\image\SCI002.png" width="15%">
  - As a support feature, Automatic gear shifting is available.\
 When this feature is enabled, the system will automatically switch between LOW and HI gears based on your current speed.\
 This can be configured via the OSD (default is OFF).\
-　　<img src="docs\image\SCI001.png" width="10%">
+　　<img src="docs\image\SCI001.png" width="15%">
 
    
 > [!NOTE]
