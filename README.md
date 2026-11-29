@@ -11,6 +11,8 @@
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - next
 
+　　　
+
 # NIGHT STRIKER (1989)
 
 <img src="docs/image/NS01.png" width="45%"> <img src="docs/image/NS02.png" width="45%">\
@@ -40,10 +42,13 @@
 - Invert the vertical axis for player ship controls
 - Hold the player ship's position (behavior similar to the Sega Saturn version)
 
+　　　
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
+
+　　　
 
 # CHASE H.Q. (1988)
 
@@ -81,10 +86,13 @@
   This feature can be configured in the OSD (default: OFF, manual shifting).\
   <img src="docs/image/CHQ001.png" width="15%">
 
+　　　
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
+
+　　　
 
 # Special Criminal Investigation / S.C.I. (1989)
 
@@ -123,6 +131,7 @@
   This feature can be configured in the OSD (default: OFF, manual shifting).\
   <img src="docs/image/SCI001.png" width="15%">
 
+　　　
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
