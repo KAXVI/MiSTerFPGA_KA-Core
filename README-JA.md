@@ -1,5 +1,7 @@
 # MiSTerFPGA_KA-Core
 
+[English](README.md#misterfpga_ka-core) / [日本語](README-JA.md#misterfpga_ka-core)
+
 > [!CAUTION]
 > これらのアーケードコアは、MiSTerFPGA上での個人利用を目的として作成されました。
 
