@@ -42,7 +42,6 @@
 - Invert the vertical axis for player ship controls
 - Hold the player ship's position (behavior similar to the Sega Saturn version)
 
-　　　
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
@@ -86,7 +85,6 @@
   This feature can be configured in the OSD (default: OFF, manual shifting).\
   <img src="docs/image/CHQ001.png" width="15%">
 
-　　　
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
@@ -131,7 +129,6 @@
   This feature can be configured in the OSD (default: OFF, manual shifting).\
   <img src="docs/image/SCI001.png" width="15%">
 
-　　　
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
