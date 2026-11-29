@@ -1,5 +1,7 @@
 # MiSTerFPGA_KA-Core
 
+[English](README.md#misterfpga_ka-core) / [日本語](README-JA.md#misterfpga_ka-core)
+
 > [!CAUTION]
 > These arcade cores were created for personal use on MiSTerFPGA.
 
