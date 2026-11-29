@@ -135,3 +135,46 @@
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
+
+　　　
+
+## Continental Circus (1989)
+
+<img src="docs\image\CC01.png" width="45%"> <img src="docs\image\CC02.png" width="45%">\
+<img src="docs\image\CC03.png" width="45%"> <img src="docs\image\CC04.png" width="45%">
+
+| Component | Processor / Chip | Implementation |
+|-|-|-|
+| Main CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sub CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sound CPU | Z80 4MHz | TV80 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
+
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
+- No MAME source code or rendering logic is used.
+
+## Feature
+
+- DIP switch support
+- CRT monitor output with horizontal and vertical position adjustment
+- Gamma and contrast correction
+- Analog controller support
+- Cyber Stick support
+- Support for select USB steering wheel controllers
+- High score saving
+
+## Game Support Features
+
+- On-screen display of the current gear (HI/LOW)\
+  When enabled, this feature displays the current gear as a HUD overlay. The original ROM data is not modified.\
+  This feature can be configured in the OSD (default: OFF).\
+　　<img src="docs\image\CC002.png" width="15%">
+- Automatic gear shifting\
+  When enabled, the core automatically switches between LOW and HI gears based on the current speed. The original ROM data is not modified.\
+  This feature can be configured in the OSD (default: OFF, manual shifting).\
+　　<img src="docs\image\CC001.png" width="15%">
+
+> [!NOTE]
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a steering wheel controller!
