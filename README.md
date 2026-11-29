@@ -11,126 +11,119 @@
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - next
 
-　　　
-
 # NIGHT STRIKER (1989)
 
-<img src="docs\image\NS01.png" width="45%"> <img src="docs\image\NS02.png" width="45%">\
-<img src="docs\image\NS03.png" width="45%"> <img src="docs\image\NS04.png" width="45%">
+<img src="docs/image/NS01.png" width="45%"> <img src="docs/image/NS02.png" width="45%">\
+<img src="docs/image/NS03.png" width="45%"> <img src="docs/image/NS04.png" width="45%">
 
-| Integrated Circuit | Processor | Internal Processing |
+| Component | Processor / Chip | Implementation |
 |-|-|-|
-| Main&Sub CPU | 68000 x2 12MHz | FX68K (within FPGA) |
-| Sound CPU | Z80 4MHz | TV80 (within FPGA) |
-| Sound Chip | YM2610 8MHz | JT10 (within FPGA) |
+| Main CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sub CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sound CPU | Z80 4MHz | TV80 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
 
-- Roads, sprites, backgrounds, and screen layout are processed by RTL circuitry within the FPGA.
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-## Feature
+## Features
 
- - Supports DIP switches
- - Supports CRT output, with horizontal/vertical position adjustment
- - Supports gamma and contrast correction
- - Supports analog controllers
- - Supports CyberStick
- - Supports high-score saving
+- DIP switch support
+- CRT monitor output with horizontal and vertical position adjustment
+- Gamma and contrast correction
+- Analog controller support
+- Cyber Stick support
+- High score saving
 
 ## Game Support Features
 
- - Supports vertical-axis inversion for controls
- - Supports position-hold functionality for controls
+- Invert the vertical axis for player ship controls
+- Hold the player ship's position (behavior similar to the Sega Saturn version)
 
-   
 > [!NOTE]
-> Recommended way to play :
-> - Setting the gamma to 0.80 and the contrast to 1.10 while playing on a CRT monitor recreates the experience of playing on an original arcade cabinet.
-> - Be sure to try it out with a [CyberStick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
-
-　　　
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
 
 # CHASE H.Q. (1988)
 
-<img src="docs\image\CHQ01.png" width="45%"> <img src="docs\image\CHQ02.png" width="45%">\
-<img src="docs\image\CHQ03.png" width="45%"> <img src="docs\image\CHQ04.png" width="45%">
+<img src="docs/image/CHQ01.png" width="45%"> <img src="docs/image/CHQ02.png" width="45%">\
+<img src="docs/image/CHQ03.png" width="45%"> <img src="docs/image/CHQ04.png" width="45%">
 
-| Integrated Circuit | Processor | Internal Processing |
+| Component | Processor / Chip | Implementation |
 |-|-|-|
-| Main&Sub CPU | 68000 x2 12MHz | FX68K (within FPGA) |
-| Sound CPU | Z80 4MHz | TV80 (within FPGA) |
-| Sound Chip | YM2610 8MHz | JT10 (within FPGA) |
+| Main CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sub CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sound CPU | Z80 4MHz | TV80 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
 
-- Roads, sprites, backgrounds, and screen layout are processed by RTL circuitry within the FPGA.
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-## Feature
+## Features
 
- - Supports DIP switches
- - Supports CRT output, with horizontal/vertical position adjustment
- - Supports gamma and contrast correction
- - Supports analog controllers
- - Supports CyberStick
- - Supports Some USB steering controllers
- - Supports high-score saving
+- DIP switch support
+- CRT monitor output with horizontal and vertical position adjustment
+- Gamma and contrast correction
+- Analog controller support
+- Cyber Stick support
+- Support for select USB steering wheel controllers
+- High score saving
 
 ## Game Support Features
 
- - As a support feature, the current gear (HI/LOW) can be displayed on the screen.\
-When this feature is enabled, it is processed in the same way as a HUD.\
-This can be configured via the OSD (default is OFF=Manual).\
-　　<img src="docs\image\CHQ002.png" width="15%">
- - As a support feature, Automatic gear shifting is available.\
-When this feature is enabled, the system will automatically switch between LOW and HI gears based on your current speed.\
-This can be configured via the OSD (default is OFF).\
-　　<img src="docs\image\CHQ001.png" width="15%">
+- On-screen display of the current gear (HI/LOW)\
+  When enabled, this feature displays the current gear as a HUD overlay. The original ROM data is not modified.\
+  This feature can be configured in the OSD (default: OFF).\
+  <img src="docs/image/CHQ002.png" width="15%">
+- Automatic gear shifting\
+  When enabled, the core automatically switches between LOW and HI gears based on the current speed. The original ROM data is not modified.\
+  This feature can be configured in the OSD (default: OFF, manual shifting).\
+  <img src="docs/image/CHQ001.png" width="15%">
 
-   
 > [!NOTE]
-> Recommended way to play :
-> - Setting the gamma to 0.80 and the contrast to 1.10 while playing on a CRT monitor recreates the experience of playing on an original arcade cabinet.
-> - Be sure to try it out with a steering controllers!
-
-　　　
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a steering wheel controller!
 
 # Special Criminal Investigation / S.C.I. (1989)
 
-<img src="docs\image\SCI01.png" width="45%"> <img src="docs\image\SCI02.png" width="45%">\
-<img src="docs\image\SCI03.png" width="45%"> <img src="docs\image\SCI04.png" width="45%">
+<img src="docs/image/SCI01.png" width="45%"> <img src="docs/image/SCI02.png" width="45%">\
+<img src="docs/image/SCI03.png" width="45%"> <img src="docs/image/SCI04.png" width="45%">
 
-| Integrated Circuit | Processor | Internal Processing |
+| Component | Processor / Chip | Implementation |
 |-|-|-|
-| Main&Sub CPU | 68000 x2 12MHz | FX68K (within FPGA) |
-| Sound CPU | Z80 4MHz | TV80 (within FPGA) |
-| Sound Chip | YM2610 8MHz | JT10 (within FPGA) |
+| Main CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sub CPU | 68000 12MHz | FX68K (in FPGA) |
+| Sound CPU | Z80 4MHz | TV80 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
 
-- Roads, sprites, backgrounds, and screen layout are processed by RTL circuitry within the FPGA.
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-## Feature
+## Features
 
- - Supports DIP switches
- - Supports CRT output, with horizontal/vertical position adjustment
- - Supports gamma and contrast correction
- - Supports analog controllers
- - Supports CyberStick
- - Supports Some USB steering controllers
- - Supports high-score saving
- - Supports Negro Torino hack
+- DIP switch support
+- CRT monitor output with horizontal and vertical position adjustment
+- Gamma and contrast correction
+- Analog controller support
+- Cyber Stick support
+- Support for select USB steering wheel controllers
+- High score saving
+- Support for the Negro Torino hack version
 
 ## Game Support Features
 
- - As a support feature, the current gear (HI/LOW) can be displayed on the screen.\
-When this feature is enabled, it is processed in the same way as a HUD.\
-This can be configured via the OSD (default is OFF=Manual).\
-　　<img src="docs\image\SCI002.png" width="15%">
- - As a support feature, Automatic gear shifting is available.\
-When this feature is enabled, the system will automatically switch between LOW and HI gears based on your current speed.\
-This can be configured via the OSD (default is OFF).\
-　　<img src="docs\image\SCI001.png" width="15%">
+- On-screen display of the current gear (HI/LOW)\
+  When enabled, this feature displays the current gear as a HUD overlay. The original ROM data is not modified.\
+  This feature can be configured in the OSD (default: OFF).\
+  <img src="docs/image/SCI002.png" width="15%">
+- Automatic gear shifting\
+  When enabled, the core automatically switches between LOW and HI gears based on the current speed. The original ROM data is not modified.\
+  This feature can be configured in the OSD (default: OFF, manual shifting).\
+  <img src="docs/image/SCI001.png" width="15%">
 
-   
 > [!NOTE]
-> Recommended way to play :
-> - Setting the gamma to 0.80 and the contrast to 1.10 while playing on a CRT monitor recreates the experience of playing on an original arcade cabinet.
-> - Be sure to try it out with a steering controllers!
-
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a steering wheel controller!
