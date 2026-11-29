@@ -11,7 +11,7 @@
 - [NIGHT STRIKER](#night-striker-1989)
 - [CHASE H.Q.](#chase-hq-1988)
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
-- next
+- [Continental Circus](#continental-circus-1989)
 
 　　　　　　
 
