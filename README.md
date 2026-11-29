@@ -138,7 +138,7 @@
 
 　　　
 
-## Continental Circus (1989)
+# Continental Circus (1989)
 
 <img src="docs\image\CC01.png" width="45%"> <img src="docs\image\CC02.png" width="45%">\
 <img src="docs\image\CC03.png" width="45%"> <img src="docs\image\CC04.png" width="45%">
