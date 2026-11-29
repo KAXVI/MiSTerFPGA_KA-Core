@@ -1,6 +1,6 @@
 # MiSTerFPGA_KA-Core
 
-[English](README.md#misterfpga_ka-core) / [日本語](README-JA.md#misterfpga_ka-core)
+[English](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README.md) / [日本語](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README-JA.md)
 
 > [!CAUTION]
 > これらのアーケードコアは、MiSTerFPGA上での個人利用を目的として作成されました。
