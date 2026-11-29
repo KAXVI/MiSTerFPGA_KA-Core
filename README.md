@@ -10,8 +10,8 @@
 
 - [NIGHT STRIKER](#night-striker-1989)
 - [CHASE H.Q.](#chase-hq-1988)
-- [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
-- [Continental Circus](#continental-circus-1989)
+- [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1993)
+- [Continental Circus](#continental-circus-1988)
 
 　　　　　　
 
@@ -94,7 +94,7 @@
 
 　　　
 
-# Special Criminal Investigation / S.C.I. (1989)
+# Special Criminal Investigation / S.C.I. (1993)
 
 <img src="docs/image/SCI01.png" width="45%"> <img src="docs/image/SCI02.png" width="45%">\
 <img src="docs/image/SCI03.png" width="45%"> <img src="docs/image/SCI04.png" width="45%">
@@ -138,7 +138,7 @@
 
 　　　
 
-# Continental Circus (1989)
+# Continental Circus (1988)
 
 <img src="docs\image\CC01.png" width="45%"> <img src="docs\image\CC02.png" width="45%">\
 <img src="docs\image\CC03.png" width="45%"> <img src="docs\image\CC04.png" width="45%">
