@@ -1,6 +1,6 @@
 # MiSTerFPGA_KA-Core
 
-[English](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README.md) / [日本語](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README-JA.md#misterfpga_ka-core)
+[English](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README.md) / [日本語](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README-JA.md)
 
 > [!CAUTION]
 > These arcade cores were created for personal use on MiSTerFPGA.
