@@ -12,8 +12,9 @@
 - [CHASE H.Q.](#chase-hq-1988)
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - [Continental Circus](#continental-circus-1987)
+- [Aqua Jack](#aqua-jack-1990)
 
-　　　　　　
+　　　
 
 # NIGHT STRIKER (1989)
 
@@ -182,3 +183,50 @@
 > Recommended way to play :
 > - CRTモニターでプレイする際に、ガンマ補正を0.80、コントラスト補正を1.10に設定すると、オリジナルのアーケード筐体でプレイしているような体験を再現できます！
 > - ぜひステアリングコントローラーで遊んでください！
+
+　　　
+
+# Aqua Jack (1990)
+
+<img src="docs\image\AJ01.png" width="45%"> <img src="docs\image\AJ02.png" width="45%">\
+<img src="docs\image\AJ03.png" width="45%"> <img src="docs\image\AJ04.png" width="45%">
+
+| 集積回路 | プロセッサ | 内部処理 |
+|-|-|-|
+| メインCPU | 68000 12MHz | FX68K（FPGA内） |
+| サブCPU | 68000 12MHz | FX68K（FPGA内） |
+| サウンドCPU | Z80 4MHz | TV80（FPGA内） |
+| サウンドチップ | YM2610 8MHz | JT10（FPGA内） |
+
+- 道路、スプライト、背景、画面レイアウトは、FPGA内部のRTL回路によって処理されます。
+- MAMEのソースコードやレンダリングロジックは使用していません。
+
+## 機能
+
+ - DIPスイッチに対応
+ - CRTモニター出力に対応し、水平/垂直の位置調整が可能
+ - ガンマ補正とコントラスト補正に対応
+ - アナログコントローラーに対応
+ - Cyber Stickに対応
+ - ハイスコアの保存に対応
+
+## ゲームサポート機能
+
+ - パレットの選択（Arcade/RGB Direct）\
+Mameなどのエミュレーターでは、色味に補正をかけるカスタムチップがエミュレートできていないため、出力されたRGB信号をそのまま表示していることから、アーケード版とは大きく色味が異なります。（特に目立つのはタイトルロゴとステージ1でしょう）\
+この機能では、コアでカスタムチップを再現してアーケード版の色味に補正した「Arcade」と、RGB信号の出力そのままの「RGB Direct」を、リアルタイムに表示切り替えできます。元のロムデータは改変しません。\
+この機能はOSDで設定できます（デフォルトはArcade）。\
+  　\
+  Arcade\
+  <img src="docs/image/AJA01.png" width="30%">  <img src="docs/image/AJR01.png" width="30%">\
+  RGB Direct\
+  <img src="docs/image/AJA02.png" width="30%">　<img src="docs/image/AJR02.png" width="30%">
+ - オートファイア機能\
+この機能を有効にすると、ボタンを幼くても自機が常にバルカン砲で攻撃するようになり、HUDのようにAUTO FIREと表示されます。特にCyber Stickでプレイするときは手元のボタンの数が足らないことがあるため、サポート機能としてお使いください。元のロムデータは改変しません。\
+この機能はOSDで設定できます（デフォルトはOFF）。\
+  <img src="docs/image/AJ001.png" width="15%">
+
+> [!NOTE]
+> Recommended way to play :
+> - CRTモニターでプレイする際に、ガンマ補正を0.80、コントラスト補正を1.10に設定すると、オリジナルのアーケード筐体でプレイしているような体験を再現できます！
+> - ぜひ[CyberStick](https://www.micomsoft.co.jp/xe1aj-usb.html)で遊んでください！
