@@ -224,7 +224,7 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
  - オートファイア機能\
 この機能を有効にすると、ボタンを幼くても自機が常にバルカン砲で攻撃するようになり、HUDのようにAUTO FIREと表示されます。特にCyber Stickでプレイするときは手元のボタンの数が足らないことがあるため、サポート機能としてお使いください。元のロムデータは改変しません。\
 この機能はOSDで設定できます（デフォルトはOFF）。\
-  <img src="docs/image/AJ001.png" width="15%">
+　　<img src="docs/image/AJ001.png" width="15%">
 
 > [!NOTE]
 > Recommended way to play :
