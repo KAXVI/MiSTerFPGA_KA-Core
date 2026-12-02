@@ -12,7 +12,7 @@
 - [CHASE H.Q.](#chase-hq-1988)
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - [Continental Circus](#continental-circus-1987)
-- [Aqua Jack](#continental-circus-1987)
+- [Aqua Jack](#aqua-jack-1990)
 　　　　　　
 
 # NIGHT STRIKER (1989)
@@ -215,8 +215,10 @@ This core allows the Japanese version to be played in 2D mode, just like the ver
   Emulators such as MAME do not emulate the custom chip that adjusts the colors, so they display the raw RGB output. As a result, the colors differ significantly from those of the arcade version (most noticeably in the title logo and Stage 1).\
   This feature lets you switch in real time between "Arcade", which reproduces the custom chip within the core to match the colors of the arcade version, and "RGB Direct", which displays the raw RGB output. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: Arcade).\
-  <img src="docs/image/AJA01.png" width="30%"> <img src="docs/image/AJA02.png" width="30%">\
-  <img src="docs/image/AJR01.png" width="30%"> <img src="docs/image/AJR02.png" width="30%">
+  Arcade\
+  <img src="docs/image/AJA01.png" width="30%">  <img src="docs/image/AJR01.png" width="30%">\
+  RGB Direct\
+  <img src="docs/image/AJA02.png" width="30%">　<img src="docs/image/AJR02.png" width="30%">
 - Auto fire\
   When enabled, the player ship continuously fires its Vulcan cannon without requiring a button press, and "AUTO FIRE" is displayed as a HUD overlay. This feature is particularly useful when playing with a Cyber Stick, as you may not have enough buttons within easy reach. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: OFF).\
@@ -225,4 +227,4 @@ This core allows the Japanese version to be played in 2D mode, just like the ver
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
-> - Try playing with a steering wheel controller!
+> - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
