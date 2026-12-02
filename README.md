@@ -224,7 +224,7 @@ This core allows the Japanese version to be played in 2D mode, just like the ver
 - Auto fire\
   When enabled, the player ship continuously fires its Vulcan cannon without requiring a button press, and "AUTO FIRE" is displayed as a HUD overlay. This feature is particularly useful when playing with a Cyber Stick, as you may not have enough buttons within easy reach. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: OFF).\
-  <img src="docs/image/AJ001.png" width="15%">
+　　<img src="docs/image/AJ001.png" width="15%">
 
 > [!NOTE]
 > Recommended way to play
