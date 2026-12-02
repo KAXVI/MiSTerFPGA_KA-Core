@@ -164,7 +164,7 @@
 - High score saving
 
 - Japanese version FIX
- - In the Japanese version, the 3D effect is locked on, causing the course to always appear doubled in emulators such as MAME.\
+  - In the Japanese version, the 3D effect is locked on, causing the course to always appear doubled in emulators such as MAME.\
 This core allows the Japanese version to be played in 2D mode, just like the versions for other regions.
 
 ## Game Support Features
