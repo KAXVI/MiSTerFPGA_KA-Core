@@ -215,6 +215,7 @@ This core allows the Japanese version to be played in 2D mode, just like the ver
   Emulators such as MAME do not emulate the custom chip that adjusts the colors, so they display the raw RGB output. As a result, the colors differ significantly from those of the arcade version (most noticeably in the title logo and Stage 1).\
   This feature lets you switch in real time between "Arcade", which reproduces the custom chip within the core to match the colors of the arcade version, and "RGB Direct", which displays the raw RGB output. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: Arcade).\
+  　\
   Arcade\
   <img src="docs/image/AJA01.png" width="30%">  <img src="docs/image/AJR01.png" width="30%">\
   RGB Direct\
