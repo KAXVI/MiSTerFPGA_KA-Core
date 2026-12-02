@@ -13,7 +13,8 @@
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - [Continental Circus](#continental-circus-1987)
 - [Aqua Jack](#aqua-jack-1990)
-　　　　　　
+
+　　　
 
 # NIGHT STRIKER (1989)
 
