@@ -82,11 +82,11 @@
 - On-screen display of the current gear (HI/LOW)\
   When enabled, this feature displays the current gear as a HUD overlay. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: OFF).\
-  <img src="docs/image/CHQ002.png" width="15%">
+　　<img src="docs/image/CHQ002.png" width="15%">
 - Automatic gear shifting\
   When enabled, the core automatically switches between LOW and HI gears based on the current speed. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: OFF, manual shifting).\
-  <img src="docs/image/CHQ001.png" width="15%">
+　　<img src="docs/image/CHQ001.png" width="15%">
 
 > [!NOTE]
 > Recommended way to play
@@ -126,11 +126,11 @@
 - On-screen display of the current gear (HI/LOW)\
   When enabled, this feature displays the current gear as a HUD overlay. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: OFF).\
-  <img src="docs/image/SCI002.png" width="15%">
+　　<img src="docs/image/SCI002.png" width="15%">
 - Automatic gear shifting\
   When enabled, the core automatically switches between LOW and HI gears based on the current speed. The original ROM data is not modified.\
   This feature can be configured in the OSD (default: OFF, manual shifting).\
-  <img src="docs/image/SCI001.png" width="15%">
+　　<img src="docs/image/SCI001.png" width="15%">
 
 > [!NOTE]
 > Recommended way to play
