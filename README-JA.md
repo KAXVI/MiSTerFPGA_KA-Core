@@ -251,6 +251,7 @@
  - アナログコントローラーに対応
  - Cyber Stickに対応
  - ハイスコアの保存に対応
+ - RTL回路によってアーケード版の色味を再現
 
 ## サポート
 
@@ -272,6 +273,7 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
   <img src="docs/image/AJA01.png" width="30%"> <img src="docs/image/AJR01.png" width="30%">\
   RGB Direct\
   <img src="docs/image/AJA02.png" width="30%"> <img src="docs/image/AJR02.png" width="30%">
+  　\
  - オートファイア機能\
 この機能を有効にすると、ボタンを幼くても自機が常にバルカン砲で攻撃するようになり、HUDのようにAUTO FIREと表示されます。特にCyber Stickでプレイするときは手元のボタンの数が足らないことがあるため、サポート機能としてお使いください。\
 この機能はOSDで設定できます（デフォルトはOFF）。\
