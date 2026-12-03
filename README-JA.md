@@ -204,7 +204,7 @@
 | Continental Circus (US set 1) | contcircu |
 | Continental Circus (US set 2) | contcircua |
 
-- 日本語版修正
+- 日本語版修正\
   日本版では、3D エフェクトがロックされた状態のため、Mameなどのエミュレーターでは常にコースが二重に表示されていました。\
 このコアでは、他リージョン版と同様に、日本版も2Dモードとして遊ぶことができます。
 
