@@ -40,6 +40,14 @@
  - Cyber Stickに対応
  - ハイスコアの保存に対応
 
+## サポート
+
+| Region | Setname |
+|-|-|
+| Night Striker (World) | nightstr |
+| Night Striker (Japan) | nightstrj |
+| Night Striker (US) | nightstru |
+
 ## ゲームサポート機能
 
  - 自機操作の垂直軸反転に対応
@@ -77,15 +85,26 @@
  - 一部のUSBステアリングコントローラーに対応
  - ハイスコアの保存に対応
 
+## サポート
+
+| Region | Setname |
+|-|-|
+| Chase H.Q. (World) | chasehq |
+| Chase H.Q. (Japan) | chasehqj |
+| Chase H.Q. (Japan, Upright) | chasehqju |
+| Chase H.Q. (US) | chasehqu |
+
 ## ゲームサポート機能
 
  - 現在のギア（HI/LOW）の画面表示\
-この機能を有効にすると、HUDのように表示されます。元のロムデータは改変しません。\
+この機能を有効にすると、HUDのように表示されます。\
 この機能はOSDで設定できます（デフォルトはOFF）。\
+元のロムデータは改変しません。\
 　　<img src="docs\image\CHQ002.png" width="15%">
  - ギアの自動変速機能\
-この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。元のロムデータは改変しません。\
+この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。\
 この機能はOSDで設定できます（デフォルトはOFF＝手動）。\
+元のロムデータは改変しません。\
 　　<img src="docs\image\CHQ001.png" width="15%">
 
 > [!NOTE]
@@ -121,15 +140,27 @@
  - ハイスコアの保存に対応
  - Negro Torino hack バージョンに対応
 
+## サポート
+
+| Region | Setname |
+|-|-|
+| S.C.I. (World set 2) | sci |
+| S.C.I. (World set 1) | scia |
+| S.C.I. (Japan) | scij |
+| S.C.I. (US) | sciu |
+| S.C.I. (Negro Torino hack) | scin |
+
 ## ゲームサポート機能
 
  - 現在のギア（HI/LOW）の画面表示\
-この機能を有効にすると、HUDのように表示されます。元のロムデータは改変しません。\
+この機能を有効にすると、HUDのように表示されます。\
 この機能はOSDで設定できます（デフォルトはOFF）。\
+元のロムデータは改変しません。\
 　　<img src="docs\image\SCI002.png" width="15%">
  - ギアの自動変速機能\
-この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。元のロムデータは改変しません。\
+この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。\
 この機能はOSDで設定できます（デフォルトはOFF＝手動）。\
+元のロムデータは改変しません。\
 　　<img src="docs\image\SCI001.png" width="15%">
 
 > [!NOTE]
@@ -164,19 +195,30 @@
  - 一部のUSBステアリングコントローラーに対応
  - ハイスコアの保存に対応
 
+## サポート
+
+| Region | Setname |
+|-|-|
+| Continental Circus (World) | contcirc |
+| Continental Circus (Japan) | contcircj |
+| Continental Circus (US set 1) | contcircu |
+| Continental Circus (US set 2) | contcircua |
+
 - 日本語版修正
-  - 日本版では、3D エフェクトがロックされた状態のため、Mameなどのエミュレーターでは常にコースが二重に表示されていました。\
+  日本版では、3D エフェクトがロックされた状態のため、Mameなどのエミュレーターでは常にコースが二重に表示されていました。\
 このコアでは、他リージョン版と同様に、日本版も2Dモードとして遊ぶことができます。
 
 ## ゲームサポート機能
 
  - 現在のギア（HI/LOW）の画面表示\
-この機能を有効にすると、HUDのように表示されます。元のロムデータは改変しません。\
+この機能を有効にすると、HUDのように表示されます。\
 この機能はOSDで設定できます（デフォルトはOFF）。\
+元のロムデータは改変しません。\
 　　<img src="docs\image\CC002.png" width="15%">
  - ギアの自動変速機能\
-この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。元のロムデータは改変しません。\
+この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。\
 この機能はOSDで設定できます（デフォルトはOFF＝手動）。\
+元のロムデータは改変しません。\
 　　<img src="docs\image\CC001.png" width="15%">
 
 > [!NOTE]
@@ -210,20 +252,30 @@
  - Cyber Stickに対応
  - ハイスコアの保存に対応
 
+## サポート
+
+| Region | Setname |
+|-|-|
+| Aqua Jack (World) | aquajack |
+| Aqua Jack (Japan) | aquajackj |
+| Aqua Jack (US) | aquajacku |
+
 ## ゲームサポート機能
 
  - パレットの選択（Arcade/RGB Direct）\
 Mameなどのエミュレーターでは、色味に補正をかけるカスタムチップがエミュレートできていないため、出力されたRGB信号をそのまま表示していることから、アーケード版とは大きく色味が異なります。（特に目立つのはタイトルロゴとステージ1でしょう）\
-この機能では、コアでカスタムチップを再現してアーケード版の色味に補正した「Arcade」と、RGB信号の出力そのままの「RGB Direct」を、リアルタイムに表示切り替えできます。元のロムデータは改変しません。\
+この機能では、コアでカスタムチップを再現してアーケード版の色味に補正した「Arcade」と、RGB信号の出力そのままの「RGB Direct」を、リアルタイムに表示切り替えできます。\
 この機能はOSDで設定できます（デフォルトはArcade）。\
+元のロムデータは改変しません。\
   　\
   Arcade\
   <img src="docs/image/AJA01.png" width="30%"> <img src="docs/image/AJR01.png" width="30%">\
   RGB Direct\
   <img src="docs/image/AJA02.png" width="30%"> <img src="docs/image/AJR02.png" width="30%">
  - オートファイア機能\
-この機能を有効にすると、ボタンを幼くても自機が常にバルカン砲で攻撃するようになり、HUDのようにAUTO FIREと表示されます。特にCyber Stickでプレイするときは手元のボタンの数が足らないことがあるため、サポート機能としてお使いください。元のロムデータは改変しません。\
+この機能を有効にすると、ボタンを幼くても自機が常にバルカン砲で攻撃するようになり、HUDのようにAUTO FIREと表示されます。特にCyber Stickでプレイするときは手元のボタンの数が足らないことがあるため、サポート機能としてお使いください。\
 この機能はOSDで設定できます（デフォルトはOFF）。\
+元のロムデータは改変しません。\
 　　<img src="docs/image/AJ001.png" width="15%">
 
 > [!NOTE]
