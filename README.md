@@ -42,11 +42,11 @@
 
 ### Supported Versions
 
-| Region | Setname |
-|-|-|
-| Night Striker (World) | nightstr |
-| Night Striker (Japan) | nightstrj |
-| Night Striker (US) | nightstru |
+　| Region | Setname |
+　|-|-|
+　| Night Striker (World) | nightstr |
+　| Night Striker (Japan) | nightstrj |
+　| Night Striker (US) | nightstru |
 
 ### Game Support Features
 
