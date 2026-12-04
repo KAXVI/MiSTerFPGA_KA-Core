@@ -31,7 +31,7 @@
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-## Features
+### Features
 
  - DIP switch support
  - CRT monitor output with horizontal and vertical position adjustment
@@ -40,7 +40,7 @@
  - Cyber Stick support
  - High score saving
 
-## Supported Versions
+### Supported Versions
 
 | Region | Setname |
 |-|-|
@@ -48,7 +48,7 @@
 | Night Striker (Japan) | nightstrj |
 | Night Striker (US) | nightstru |
 
-## Game Support Features
+### Game Support Features
 
  - Invert the vertical axis for player ship controls
  - Hold the player ship's position (behavior similar to the Sega Saturn version)
