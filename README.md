@@ -31,7 +31,7 @@
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-### Features
+## Features
 
  - DIP switch support
  - CRT monitor output with horizontal and vertical position adjustment
@@ -40,7 +40,7 @@
  - Cyber Stick support
  - High score saving
 
-### Supported Versions
+## Supported Versions
 
 | Region | Setname |
 |-|-|
@@ -48,7 +48,7 @@
 | Night Striker (Japan) | nightstrj |
 | Night Striker (US) | nightstru |
 
-### Game Support Features
+## Game Support Features
 
  - Invert the vertical axis for player ship controls
  - Hold the player ship's position (behavior similar to the Sega Saturn version)
@@ -75,7 +75,7 @@
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-### Features
+## Features
 
  - DIP switch support
  - CRT monitor output with horizontal and vertical position adjustment
@@ -85,7 +85,7 @@
  - Support for select USB steering wheel controllers
  - High score saving
 
-### Supported Versions
+## Supported Versions
 
 | Region | Setname |
 |-|-|
@@ -94,7 +94,7 @@
 | Chase H.Q. (Japan, Upright) | chasehqju |
 | Chase H.Q. (US) | chasehqu |
 
-### Game Support Features
+## Game Support Features
 
  - On-screen display of the current gear (HI/LOW)\
 When enabled, this feature displays the current gear as a HUD overlay.\
@@ -129,7 +129,7 @@ The original ROM data is not modified.\
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-### Features
+## Features
 
  - DIP switch support
  - CRT monitor output with horizontal and vertical position adjustment
@@ -140,7 +140,7 @@ The original ROM data is not modified.\
  - High score saving
  - Support for the Negro Torino hack version
 
-### Supported Versions
+## Supported Versions
 
 | Region | Setname |
 |-|-|
@@ -150,7 +150,7 @@ The original ROM data is not modified.\
 | S.C.I. (US) | sciu |
 | S.C.I. (Negro Torino hack) | scin |
 
-### Game Support Features
+## Game Support Features
 
  - On-screen display of the current gear (HI/LOW)\
 When enabled, this feature displays the current gear as a HUD overlay.\
@@ -185,7 +185,7 @@ The original ROM data is not modified.\
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-### Features
+## Features
 
  - DIP switch support
  - CRT monitor output with horizontal and vertical position adjustment
@@ -195,7 +195,7 @@ The original ROM data is not modified.\
  - Support for select USB steering wheel controllers
  - High score saving
 
-### Supported Versions
+## Supported Versions
 
 | Region | Setname |
 |-|-|
@@ -208,7 +208,7 @@ The original ROM data is not modified.\
   In the Japanese version, the 3D effect is locked on, causing the course to always appear doubled in emulators such as MAME.\
 This core allows the Japanese version to be played in 2D mode, just like the versions for other regions.
 
-### Game Support Features
+## Game Support Features
 
  - On-screen display of the current gear (HI/LOW)\
 When enabled, this feature displays the current gear as a HUD overlay.\
@@ -243,7 +243,7 @@ The original ROM data is not modified.\
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
 
-### Features
+## Features
 
  - DIP switch support
  - CRT monitor output with horizontal and vertical position adjustment
@@ -253,7 +253,7 @@ The original ROM data is not modified.\
  - High score saving
  - Arcade colors reproduced by RTL circuitry
 
-### Supported Versions
+## Supported Versions
 
 | Region | Setname |
 |-|-|
@@ -261,7 +261,7 @@ The original ROM data is not modified.\
 | Aqua Jack (Japan) | aquajackj |
 | Aqua Jack (US) | aquajacku |
 
-### Game Support Features
+## Game Support Features
 
  - Palette selection (Arcade/RGB Direct)\
 Emulators such as MAME do not emulate the custom chip that adjusts the colors, so they display the raw RGB output. As a result, the colors differ significantly from those of the arcade version (most noticeably in the title logo and Stage 1).\
