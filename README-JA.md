@@ -360,8 +360,9 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 - ダウンロードした`LetsTVClassic.rbf`を`/media/fat/_Console`にコピーしてください。
 - `/media/fat/games`に`LetsTVClassic`フォルダを作り、ロムイメージをコピーしてください。
 - コアを起動したら、OSDの Load ROM からロムイメージを選択してください。ゲームが始まります。
-- ロムイメージはMAMEのものが使用できます。\
-| タイトル | Setname |
+- ロムイメージはMAMEのものが使用できます。
+
+| Title | Setname |
 |-|-|
 | ナムコ ノスタルジア 1 | namcons1 |
 | ナムコ ノスタルジア 2 | namcons2 |
