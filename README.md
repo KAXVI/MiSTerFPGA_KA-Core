@@ -3,7 +3,7 @@
 [English](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README.md) / [日本語](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README-JA.md)
 
 > [!CAUTION]
-> These arcade cores were created for personal use on MiSTerFPGA.
+> These arcade and console cores were created for personal use on MiSTerFPGA.
 
 > [!IMPORTANT]
 > I love Taito Z.
