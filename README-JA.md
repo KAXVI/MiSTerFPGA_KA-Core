@@ -14,6 +14,16 @@
 - [Continental Circus](#continental-circus-1987)
 - [Aqua Jack](#aqua-jack-1990)
 
+> [!IMPORTANT]
+> I made this because I wanted to play a remixed version of KiKi KaiKai on a CRT monitor.
+
+- [Let's! TV Play Classic](#)
+
+　　　
+
+> [!IMPORTANT]
+> Taito Z
+
 　　　
 
 # NIGHT STRIKER (1989)
@@ -284,3 +294,86 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 > Recommended way to play :
 > - CRTモニターでプレイする際に、ガンマ補正を0.80、コントラスト補正を1.10に設定すると、オリジナルのアーケード筐体でプレイしているような体験を再現できます！
 > - ぜひ[CyberStick](https://www.micomsoft.co.jp/xe1aj-usb.html)で遊んでください！
+
+　　　
+
+> [!IMPORTANT]
+> Console
+
+　　　
+
+# Let's! TV Play Classic (2006)
+
+バンダイの「レッツ！TVプレイCLASSIC」は、2006年に日本国内で発売されたテレビ接続型のプラグ＆プレイゲーム機です。\
+各タイトルいずれも、アーケード版を元にして丁寧な独自の移植がされており、アーケード版やファミコン版などとも一味違うゲームプレイを楽しむことができます。
+
+<img src="docs\image\LTP001.png" width="45%">
+
+## ラインナップ（全4機種）
+
+### ナムコ ノスタルジア 1
+<img src="docs\image\LTP_N101.png" width="45%"> <img src="docs\image\LTP_N102.png" width="45%">
+
+- ナムコ ノスタルジア 1
+  - ゼビウス
+  - マッピー
+  - ゼビウス スクランブルミッション（リミックス）
+  - マッピー ニャームコ団の逆襲（リミックス）
+
+<img src="docs\image\LTP_N1T1_01.png" width="25%"> <img src="docs\image\LTP_N1T1_02.png" width="25%"> <img src="docs\image\LTP_N1T2_01.png" width="25%"> <img src="docs\image\LTP_N1T2_02.png" width="25%">
+<img src="docs\image\LTP_N1T3_01.png" width="25%"> <img src="docs\image\LTP_N1T3_02.png" width="25%"> <img src="docs\image\LTP_N1T4_01.png" width="25%"> <img src="docs\image\LTP_N1T4_02.png" width="25%">
+
+### ナムコ ノスタルジア 2
+<img src="docs\image\LTP_N201.png" width="45%"> <img src="docs\image\LTP_N202.png" width="45%">
+
+- ナムコ ノスタルジア 2
+  - ドラゴンバスター
+  - ギャプラス
+  - ドラゴンバスター ハンドレッド（リミックス）
+  - ギャプラス ファランクス（リミックス）
+
+<img src="docs\image\LTP_N2T1_01.png" width="25%"> <img src="docs\image\LTP_N2T1_02.png" width="25%"> <img src="docs\image\LTP_N2T2_01.png" width="25%"> <img src="docs\image\LTP_N2T2_02.png" width="25%">
+<img src="docs\image\LTP_N2T3_01.png" width="25%"> <img src="docs\image\LTP_N2T3_02.png" width="25%"> <img src="docs\image\LTP_N2T4_01.png" width="25%"> <img src="docs\image\LTP_N2T4_02.png" width="25%">
+
+### タイトー ノスタルジア 1
+<img src="docs\image\LTP_T101.png" width="45%"> <img src="docs\image\LTP_T102.png" width="45%">
+
+- タイトー ノスタルジア 1
+  - 影の伝説
+  - 黄金の城
+  - 影の伝説 改伝（リミックス）
+  - 黄金の城 アマゾネス（リミックス）
+
+<img src="docs\image\LTP_T1T1_01.png" width="25%"> <img src="docs\image\LTP_T1T1_02.png" width="25%"> <img src="docs\image\LTP_T1T2_01.png" width="25%"> <img src="docs\image\LTP_T1T2_02.png" width="25%">
+<img src="docs\image\LTP_T1T3_01.png" width="25%"> <img src="docs\image\LTP_T1T3_02.png" width="25%"> <img src="docs\image\LTP_T1T4_01.png" width="25%"> <img src="docs\image\LTP_T1T4_02.png" width="25%">
+
+### タイトー ノスタルジア 2
+<img src="docs\image\LTP_T201.png" width="45%"> <img src="docs\image\LTP_T202.png" width="45%">
+
+- タイトー ノスタルジア 1
+  - 奇々怪界
+  - スラップファイト
+  - 奇々怪界 覚蓮坊（リミックス）
+  - スラップファイト タイガー（リミックス）
+
+<img src="docs\image\LTP_T2T1_01.png" width="25%"> <img src="docs\image\LTP_T2T1_02.png" width="25%"> <img src="docs\image\LTP_T2T2_01.png" width="25%"> <img src="docs\image\LTP_T2T2_02.png" width="25%">
+<img src="docs\image\LTP_T2T3_01.png" width="25%"> <img src="docs\image\LTP_T2T3_02.png" width="25%"> <img src="docs\image\LTP_T2T4_01.png" width="25%"> <img src="docs\image\LTP_T2T4_02.png" width="25%">
+
+## 機能
+
+ - CRTモニター出力に対応し、水平/垂直の位置調整が可能
+ - ガンマ補正とコントラスト補正に対応
+ - データ保存に対応
+
+## インストールと実行方法
+
+- ダウンロードした`LetsTVClassic.rbf`を`/media/fat/_Console`にコピーしてください。
+- `/media/fat/games`に`LetsTVClassic`フォルダを作り、ロムイメージをコピーしてください。
+- コアを起動したら、OSDの Load ROM からロムイメージを選択してください。ゲームが始まります。
+- ロムイメージはMAMEのものが使用できます。
+| タイトル | Setname |
+|-|-|
+| ナムコ ノスタルジア 1 | namcons1 |
+| ナムコ ノスタルジア 2 | namcons2 |
+| タイトー ノスタルジア 1 | taitons1 |
+| タイトー ノスタルジア 2 | taitons2 |
