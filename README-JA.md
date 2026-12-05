@@ -21,11 +21,6 @@
 
 　　　
 
-> [!IMPORTANT]
-> Taito Z
-
-　　　
-
 # NIGHT STRIKER (1989)
 
 <img src="docs\image\NS01.png" width="45%"> <img src="docs\image\NS02.png" width="45%">\
@@ -297,11 +292,6 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 
 　　　
 
-> [!IMPORTANT]
-> Console
-
-　　　
-
 # Let's! TV Play Classic (2006)
 
 バンダイの「レッツ！TVプレイCLASSIC」は、2006年に日本国内で発売されたテレビ接続型のプラグ＆プレイゲーム機です。\
@@ -312,13 +302,13 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 ## ラインナップ（全4機種）
 
 ### ナムコ ノスタルジア 1
-<img src="docs\image\LTP_N101.png" width="40%"> <img src="docs\image\LTP_N102.png" width="40%">
 
-- ナムコ ノスタルジア 1
   - ゼビウス
   - マッピー
   - ゼビウス スクランブルミッション（リミックス）
   - マッピー ニャームコ団の逆襲（リミックス）
+
+<img src="docs\image\LTP_N101.png" width="40%"> <img src="docs\image\LTP_N102.png" width="40%">
 
 <img src="docs\image\LTP_N1T1_01.png" width="20%"> <img src="docs\image\LTP_N1T1_02.png" width="20%"> <img src="docs\image\LTP_N1T2_01.png" width="20%"> <img src="docs\image\LTP_N1T2_02.png" width="20%">
 <img src="docs\image\LTP_N1T3_01.png" width="20%"> <img src="docs\image\LTP_N1T3_02.png" width="20%"> <img src="docs\image\LTP_N1T4_01.png" width="20%"> <img src="docs\image\LTP_N1T4_02.png" width="20%">
