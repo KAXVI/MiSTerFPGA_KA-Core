@@ -307,12 +307,12 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 バンダイの「レッツ！TVプレイCLASSIC」は、2006年に日本国内で発売されたテレビ接続型のプラグ＆プレイゲーム機です。\
 各タイトルいずれも、アーケード版を元にして丁寧な独自の移植がされており、アーケード版やファミコン版などとも一味違うゲームプレイを楽しむことができます。
 
-<img src="docs\image\LTP001.png" width="45%">
+<img src="docs\image\LTP001.png" width="40%">
 
 ## ラインナップ（全4機種）
 
 ### ナムコ ノスタルジア 1
-<img src="docs\image\LTP_N101.png" width="45%"> <img src="docs\image\LTP_N102.png" width="45%">
+<img src="docs\image\LTP_N101.png" width="40%"> <img src="docs\image\LTP_N102.png" width="40%">
 
 - ナムコ ノスタルジア 1
   - ゼビウス
@@ -320,8 +320,8 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
   - ゼビウス スクランブルミッション（リミックス）
   - マッピー ニャームコ団の逆襲（リミックス）
 
-<img src="docs\image\LTP_N1T1_01.png" width="25%"> <img src="docs\image\LTP_N1T1_02.png" width="25%"> <img src="docs\image\LTP_N1T2_01.png" width="25%"> <img src="docs\image\LTP_N1T2_02.png" width="25%">
-<img src="docs\image\LTP_N1T3_01.png" width="25%"> <img src="docs\image\LTP_N1T3_02.png" width="25%"> <img src="docs\image\LTP_N1T4_01.png" width="25%"> <img src="docs\image\LTP_N1T4_02.png" width="25%">
+<img src="docs\image\LTP_N1T1_01.png" width="20%"> <img src="docs\image\LTP_N1T1_02.png" width="20%"> <img src="docs\image\LTP_N1T2_01.png" width="20%"> <img src="docs\image\LTP_N1T2_02.png" width="20%">
+<img src="docs\image\LTP_N1T3_01.png" width="20%"> <img src="docs\image\LTP_N1T3_02.png" width="20%"> <img src="docs\image\LTP_N1T4_01.png" width="20%"> <img src="docs\image\LTP_N1T4_02.png" width="20%">
 
 ### ナムコ ノスタルジア 2
 <img src="docs\image\LTP_N201.png" width="45%"> <img src="docs\image\LTP_N202.png" width="45%">
