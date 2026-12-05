@@ -3,7 +3,7 @@
 [English](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README.md) / [日本語](https://github.com/KAXVI/MiSTerFPGA_KA-Core/blob/main/README-JA.md)
 
 > [!CAUTION]
-> これらのアーケードコアは、MiSTerFPGA上での個人利用を目的として作成されました。
+> これらのアーケードコアやコンソールコアは、MiSTerFPGA上での個人利用を目的として作成されました。
 
 > [!IMPORTANT]
 > I love Taito Z.
@@ -17,7 +17,7 @@
 > [!IMPORTANT]
 > I made this because I wanted to play a remixed version of KiKi KaiKai on a CRT monitor.
 
-- [Let's! TV Play Classic](#)
+- [Let's! TV Play Classic](#lets-tv-play-classic-2006)
 
 　　　
 
