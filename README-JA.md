@@ -314,40 +314,40 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 <img src="docs\image\LTP_N1T3_01.png" width="20%"> <img src="docs\image\LTP_N1T3_02.png" width="20%"> <img src="docs\image\LTP_N1T4_01.png" width="20%"> <img src="docs\image\LTP_N1T4_02.png" width="20%">
 
 ### ナムコ ノスタルジア 2
-<img src="docs\image\LTP_N201.png" width="45%"> <img src="docs\image\LTP_N202.png" width="45%">
 
-- ナムコ ノスタルジア 2
   - ドラゴンバスター
   - ギャプラス
   - ドラゴンバスター ハンドレッド（リミックス）
   - ギャプラス ファランクス（リミックス）
 
-<img src="docs\image\LTP_N2T1_01.png" width="25%"> <img src="docs\image\LTP_N2T1_02.png" width="25%"> <img src="docs\image\LTP_N2T2_01.png" width="25%"> <img src="docs\image\LTP_N2T2_02.png" width="25%">
-<img src="docs\image\LTP_N2T3_01.png" width="25%"> <img src="docs\image\LTP_N2T3_02.png" width="25%"> <img src="docs\image\LTP_N2T4_01.png" width="25%"> <img src="docs\image\LTP_N2T4_02.png" width="25%">
+<img src="docs\image\LTP_N201.png" width="40%"> <img src="docs\image\LTP_N202.png" width="40%">
+
+<img src="docs\image\LTP_N2T1_01.png" width="20%"> <img src="docs\image\LTP_N2T1_02.png" width="20%"> <img src="docs\image\LTP_N2T2_01.png" width="20%"> <img src="docs\image\LTP_N2T2_02.png" width="20%">
+<img src="docs\image\LTP_N2T3_01.png" width="20%"> <img src="docs\image\LTP_N2T3_02.png" width="20%"> <img src="docs\image\LTP_N2T4_01.png" width="20%"> <img src="docs\image\LTP_N2T4_02.png" width="20%">
 
 ### タイトー ノスタルジア 1
-<img src="docs\image\LTP_T101.png" width="45%"> <img src="docs\image\LTP_T102.png" width="45%">
 
-- タイトー ノスタルジア 1
   - 影の伝説
   - 黄金の城
   - 影の伝説 改伝（リミックス）
   - 黄金の城 アマゾネス（リミックス）
 
-<img src="docs\image\LTP_T1T1_01.png" width="25%"> <img src="docs\image\LTP_T1T1_02.png" width="25%"> <img src="docs\image\LTP_T1T2_01.png" width="25%"> <img src="docs\image\LTP_T1T2_02.png" width="25%">
-<img src="docs\image\LTP_T1T3_01.png" width="25%"> <img src="docs\image\LTP_T1T3_02.png" width="25%"> <img src="docs\image\LTP_T1T4_01.png" width="25%"> <img src="docs\image\LTP_T1T4_02.png" width="25%">
+<img src="docs\image\LTP_T101.png" width="40%"> <img src="docs\image\LTP_T102.png" width="40%">
+
+<img src="docs\image\LTP_T1T1_01.png" width="20%"> <img src="docs\image\LTP_T1T1_02.png" width="20%"> <img src="docs\image\LTP_T1T2_01.png" width="20%"> <img src="docs\image\LTP_T1T2_02.png" width="20%">
+<img src="docs\image\LTP_T1T3_01.png" width="20%"> <img src="docs\image\LTP_T1T3_02.png" width="20%"> <img src="docs\image\LTP_T1T4_01.png" width="20%"> <img src="docs\image\LTP_T1T4_02.png" width="20%">
 
 ### タイトー ノスタルジア 2
-<img src="docs\image\LTP_T201.png" width="45%"> <img src="docs\image\LTP_T202.png" width="45%">
 
-- タイトー ノスタルジア 1
   - 奇々怪界
   - スラップファイト
   - 奇々怪界 覚蓮坊（リミックス）
   - スラップファイト タイガー（リミックス）
 
-<img src="docs\image\LTP_T2T1_01.png" width="25%"> <img src="docs\image\LTP_T2T1_02.png" width="25%"> <img src="docs\image\LTP_T2T2_01.png" width="25%"> <img src="docs\image\LTP_T2T2_02.png" width="25%">
-<img src="docs\image\LTP_T2T3_01.png" width="25%"> <img src="docs\image\LTP_T2T3_02.png" width="25%"> <img src="docs\image\LTP_T2T4_01.png" width="25%"> <img src="docs\image\LTP_T2T4_02.png" width="25%">
+<img src="docs\image\LTP_T201.png" width="40%"> <img src="docs\image\LTP_T202.png" width="40%">
+
+<img src="docs\image\LTP_T2T1_01.png" width="20%"> <img src="docs\image\LTP_T2T1_02.png" width="20%"> <img src="docs\image\LTP_T2T2_01.png" width="20%"> <img src="docs\image\LTP_T2T2_02.png" width="20%">
+<img src="docs\image\LTP_T2T3_01.png" width="20%"> <img src="docs\image\LTP_T2T3_02.png" width="20%"> <img src="docs\image\LTP_T2T4_01.png" width="20%"> <img src="docs\image\LTP_T2T4_02.png" width="20%">
 
 ## 機能
 
@@ -360,7 +360,7 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 - ダウンロードした`LetsTVClassic.rbf`を`/media/fat/_Console`にコピーしてください。
 - `/media/fat/games`に`LetsTVClassic`フォルダを作り、ロムイメージをコピーしてください。
 - コアを起動したら、OSDの Load ROM からロムイメージを選択してください。ゲームが始まります。
-- ロムイメージはMAMEのものが使用できます。
+- ロムイメージはMAMEのものが使用できます。\
 | タイトル | Setname |
 |-|-|
 | ナムコ ノスタルジア 1 | namcons1 |
