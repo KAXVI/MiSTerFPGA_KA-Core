@@ -170,7 +170,7 @@ The original ROM data is not modified.\
 
 　　　
 
-# Continental Circus (1987)
+# :racing_car:Continental Circus (1987)
 
 <img src="docs\image\CC01.png" width="45%"> <img src="docs\image\CC02.png" width="45%">\
 <img src="docs\image\CC03.png" width="45%"> <img src="docs\image\CC04.png" width="45%">
