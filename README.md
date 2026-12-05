@@ -14,6 +14,11 @@
 - [Continental Circus](#continental-circus-1987)
 - [Aqua Jack](#aqua-jack-1990)
 
+> [!IMPORTANT]
+> I made this because I wanted to play a remixed version of KiKi KaiKai on a CRT monitor.
+
+- [Let's! TV Play Classic](#lets-tv-play-classic-2006)
+
 　　　
 
 # NIGHT STRIKER (1989)
@@ -284,3 +289,84 @@ The original ROM data is not modified.\
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
+
+　　　
+
+# Let's! TV Play Classic (2006)
+
+Bandai's Let's! TV Play Classic is a series of plug-and-play game consoles released in Japan in 2006 that connect directly to a TV.\
+Each game is a carefully crafted, custom port based on the arcade original, offering a gameplay experience that differs from both the arcade and Famicom versions.
+
+<img src="docs\image\LTP001.png" width="40%">
+
+## Lineup (4 Models)
+
+### Namco Nostalgia 1
+
+  - Xevious
+  - Mappy
+  - Xevious: Scramble Mission (Remix)
+  - Mappy: Revenge of the Nyamco Gang (Remix)
+
+<img src="docs\image\LTP_N101.png" width="40%"> <img src="docs\image\LTP_N102.png" width="40%">
+
+<img src="docs\image\LTP_N1T1_01.png" width="20%"> <img src="docs\image\LTP_N1T1_02.png" width="20%"> <img src="docs\image\LTP_N1T2_01.png" width="20%"> <img src="docs\image\LTP_N1T2_02.png" width="20%">
+<img src="docs\image\LTP_N1T3_01.png" width="20%"> <img src="docs\image\LTP_N1T3_02.png" width="20%"> <img src="docs\image\LTP_N1T4_01.png" width="20%"> <img src="docs\image\LTP_N1T4_02.png" width="20%">
+
+### Namco Nostalgia 2
+
+  - Dragon Buster
+  - Gaplus
+  - Dragon Buster: Hundred (Remix)
+  - Gaplus: Phalanx (Remix)
+
+<img src="docs\image\LTP_N201.png" width="40%"> <img src="docs\image\LTP_N202.png" width="40%">
+
+<img src="docs\image\LTP_N2T1_01.png" width="20%"> <img src="docs\image\LTP_N2T1_02.png" width="20%"> <img src="docs\image\LTP_N2T2_01.png" width="20%"> <img src="docs\image\LTP_N2T2_02.png" width="20%">
+<img src="docs\image\LTP_N2T3_01.png" width="20%"> <img src="docs\image\LTP_N2T3_02.png" width="20%"> <img src="docs\image\LTP_N2T4_01.png" width="20%"> <img src="docs\image\LTP_N2T4_02.png" width="20%">
+
+### Taito Nostalgia 1
+
+  - The Legend of Kage
+  - Gladiator
+  - The Legend of Kage: Kaiden (Remix)
+  - Gladiator: Amazoness (Remix)
+
+<img src="docs\image\LTP_T101.png" width="40%"> <img src="docs\image\LTP_T102.png" width="40%">
+
+<img src="docs\image\LTP_T1T1_01.png" width="20%"> <img src="docs\image\LTP_T1T1_02.png" width="20%"> <img src="docs\image\LTP_T1T2_01.png" width="20%"> <img src="docs\image\LTP_T1T2_02.png" width="20%">
+<img src="docs\image\LTP_T1T3_01.png" width="20%"> <img src="docs\image\LTP_T1T3_02.png" width="20%"> <img src="docs\image\LTP_T1T4_01.png" width="20%"> <img src="docs\image\LTP_T1T4_02.png" width="20%">
+
+### Taito Nostalgia 2
+
+  - KiKi KaiKai
+  - Slap Fight
+  - KiKi KaiKai: Kakurenbo (Remix)
+  - Slap Fight: Tiger (Remix)
+
+<img src="docs\image\LTP_T201.png" width="40%"> <img src="docs\image\LTP_T202.png" width="40%">
+
+<img src="docs\image\LTP_T2T1_01.png" width="20%"> <img src="docs\image\LTP_T2T1_02.png" width="20%"> <img src="docs\image\LTP_T2T2_01.png" width="20%"> <img src="docs\image\LTP_T2T2_02.png" width="20%">
+<img src="docs\image\LTP_T2T3_01.png" width="20%"> <img src="docs\image\LTP_T2T3_02.png" width="20%"> <img src="docs\image\LTP_T2T4_01.png" width="20%"> <img src="docs\image\LTP_T2T4_02.png" width="20%">
+
+## Features
+
+ - CRT monitor output with horizontal and vertical position adjustment
+ - Gamma and contrast correction
+ - Data saving
+
+## Installation and Usage
+
+- Copy the downloaded `LetsTVClassic.rbf` file to `/media/fat/_Console`.
+- Create a `LetsTVClassic` folder in `/media/fat/games` and copy your ROM images into it.
+- Launch the core, then select a ROM image using Load ROM in the OSD. The game will start.
+- ROM images for MAME can be used.
+
+## Supported Versions
+
+| Title | Setname |
+|-|-|
+| Namco Nostalgia 1 | namcons1 |
+| Namco Nostalgia 2 | namcons2 |
+| Taito Nostalgia 1 | taitons1 |
+| Taito Nostalgia 2 | taitons2 |
