@@ -292,6 +292,61 @@ The original ROM data is not modified.\
 
 　　　
 
+# Racing Beat (1991)
+
+<img src="docs\image\RB01.png" width="45%"> <img src="docs\image\RB02.png" width="45%">\
+<img src="docs\image\RB03.png" width="45%"> <img src="docs\image\RB04.png" width="45%">
+
+| Component | Processor / Chip | Implementation |
+|-|-|-|
+| Main CPU | 68000 16MHz | FX68K (in FPGA) |
+| Sub CPU | 68000 16MHz | FX68K (in FPGA) |
+| Sound CPU | Z80 4MHz | TV80 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
+
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
+- No MAME source code or rendering logic is used.
+
+## Features
+
+ - DIP switch support
+ - CRT monitor output with horizontal and vertical position adjustment
+ - Gamma and contrast correction
+ - Analog controller support
+ - Cyber Stick support
+ - Support for select USB steering wheel controllers
+ - High score saving
+ - Arcade colors reproduced by RTL circuitry
+
+## Supported Versions
+
+| Region | Setname |
+|-|-|
+| Racing Beat (World) | racingb |
+| Racing Beat (Japan) | racingbj |
+
+## Game Support Features
+
+ - On-screen display of the current gear (HI/LOW)\
+When enabled, this feature displays the current gear as a HUD overlay.\
+This feature can be configured in the OSD (default: OFF).\
+The original ROM data is not modified.\
+　　<img src="docs\image\RB002.png" width="15%">
+ - Automatic gear shifting\
+When enabled, the core automatically switches between LOW and HI gears based on the current speed.\
+This feature can be configured in the OSD (default: OFF, manual shifting).\
+The original ROM data is not modified.\
+　　<img src="docs\image\RB001.png" width="15%">
+
+> [!NOTE]
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
+
+　　　
+
+　　　
+
 # Let's! TV Play Classic (2006)
 
 Bandai's Let's! TV Play Classic is a series of plug-and-play game consoles released in Japan in 2006 that connect directly to a TV.\
