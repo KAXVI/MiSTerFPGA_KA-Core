@@ -13,6 +13,7 @@
 - [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
 - [Continental Circus](#continental-circus-1987)
 - [Aqua Jack](#aqua-jack-1990)
+- [Racing Beat](#racing-beat-1991)
 
 > [!IMPORTANT]
 > I made this because I wanted to play a remixed version of KiKi KaiKai on a CRT monitor.
