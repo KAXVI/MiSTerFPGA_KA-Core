@@ -339,6 +339,10 @@ This feature can be configured in the OSD (default: OFF, manual shifting).\
 The original ROM data is not modified.\
 　　<img src="docs\image\RB002.png" width="15%">
 
+> [!CAUTION]
+> The communication controller is not implemented.\
+> Please set Network to OFF in the DIP switch settings before playing.
+
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
