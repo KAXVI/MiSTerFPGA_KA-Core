@@ -340,7 +340,7 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 　　<img src="docs\image\RB002.png" width="15%">
 
 > [!CAUTION]
-> 通信コントローラーは未実装です。
+> 通信コントローラーは未実装です。\
 > Dip Switch の Network は OFF で遊んでください。
 
 > [!NOTE]
