@@ -342,7 +342,7 @@ The original ROM data is not modified.\
 > [!NOTE]
 > Recommended way to play
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
-> - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
+> - Try playing with a steering wheel controller!
 
 　　　
 
