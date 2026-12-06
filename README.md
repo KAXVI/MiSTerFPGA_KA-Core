@@ -331,12 +331,12 @@ The original ROM data is not modified.\
 When enabled, this feature displays the current gear as a HUD overlay.\
 This feature can be configured in the OSD (default: OFF).\
 The original ROM data is not modified.\
-　　<img src="docs\image\RB002.png" width="15%">
+　　<img src="docs\image\RB001.png" width="15%">
  - Automatic gear shifting\
 When enabled, the core automatically switches between LOW and HI gears based on the current speed.\
 This feature can be configured in the OSD (default: OFF, manual shifting).\
 The original ROM data is not modified.\
-　　<img src="docs\image\RB001.png" width="15%">
+　　<img src="docs\image\RB002.png" width="15%">
 
 > [!NOTE]
 > Recommended way to play
