@@ -293,6 +293,61 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 
 　　　
 
+# Racing Beat (1991)
+
+<img src="docs\image\RB01.png" width="45%"> <img src="docs\image\RB02.png" width="45%">\
+<img src="docs\image\RB03.png" width="45%"> <img src="docs\image\RB04.png" width="45%">
+
+| 集積回路 | プロセッサ | 内部処理 |
+|-|-|-|
+| メインCPU | 68000 16MHz | FX68K（FPGA内） |
+| サブCPU | 68000 166MHz | FX68K（FPGA内） |
+| サウンドCPU | Z80 4MHz | TV80（FPGA内） |
+| サウンドチップ | YM2610 8MHz | JT10（FPGA内） |
+
+- 道路、スプライト、背景、画面レイアウトは、FPGA内部のRTL回路によって処理されます。
+- MAMEのソースコードやレンダリングロジックは使用していません。
+
+## 機能
+
+ - DIPスイッチに対応
+ - CRTモニター出力に対応し、水平/垂直の位置調整が可能
+ - ガンマ補正とコントラスト補正に対応
+ - アナログコントローラーに対応
+ - Cyber Stickに対応
+ - ハイスコアの保存に対応
+ - 一部のUSBステアリングコントローラーに対応
+ - RTL回路によってアーケード版の色味を再現
+
+## サポート
+
+| Region | Setname |
+|-|-|
+| Racing Beat (World) | racingb |
+| Racing Beat (Japan) | racingbj |
+
+## ゲームサポート機能
+
+ - 現在のギア（HI/LOW）の画面表示\
+この機能を有効にすると、HUDのように表示されます。\
+この機能はOSDで設定できます（デフォルトはOFF）。\
+元のロムデータは改変しません。\
+　　<img src="docs\image\RB001.png" width="15%">
+ - ギアの自動変速機能\
+この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。\
+この機能はOSDで設定できます（デフォルトはOFF＝手動）。\
+元のロムデータは改変しません。\
+　　<img src="docs\image\RB002.png" width="15%">
+
+> [!NOTE]
+> Recommended way to play :
+> - CRTモニターでプレイする際に、ガンマ補正を0.80、コントラスト補正を1.10に設定すると、オリジナルのアーケード筐体でプレイしているような体験を再現できます！
+> - ぜひステアリングコントローラーで遊んでください！
+
+　　　
+
+　　　
+
 # Let's! TV Play Classic (2006)
 
 バンダイの「レッツ！TVプレイCLASSIC」は、2006年に日本国内で発売されたテレビ接続型のプラグ＆プレイゲーム機です。\
