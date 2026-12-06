@@ -279,7 +279,7 @@ The original ROM data is not modified.\
   <img src="docs/image/AJA01.png" width="30%"> <img src="docs/image/AJR01.png" width="30%">\
   RGB Direct\
   <img src="docs/image/AJA02.png" width="30%"> <img src="docs/image/AJR02.png" width="30%">
-  　\
+  　
  - Auto fire\
 When enabled, the player ship continuously fires its Vulcan cannon without requiring a button press, and "AUTO FIRE" is displayed as a HUD overlay. This feature is particularly useful when playing with a Cyber Stick, as you may not have enough buttons within easy reach.\
 This feature can be configured in the OSD (default: OFF).\
