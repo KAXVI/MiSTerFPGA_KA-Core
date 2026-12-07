@@ -16,7 +16,7 @@
 - [Racing Beat](#racing-beat-1991)
 
 > [!IMPORTANT]
-> I made this because I wanted to play a remixed version of KiKi KaiKai on a CRT monitor.
+> I love Taito. I love Namco.
 
 - [Let's! TV Play Classic](#lets-tv-play-classic-2006)
 
@@ -341,7 +341,7 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 
 > [!CAUTION]
 > 通信コントローラーは未実装です。\
-> Dip Switch の Network は OFF で遊んでください。
+> Dip Switch の Network は OFF で遊んでください（デフォルトはOFF）。
 
 > [!NOTE]
 > Recommended way to play :
