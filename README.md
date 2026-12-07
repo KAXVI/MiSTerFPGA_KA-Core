@@ -21,7 +21,7 @@
 
 - [Let's! TV Play Classic](#lets-tv-play-classic-2006)
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # NIGHT STRIKER (1989)
 
@@ -65,7 +65,7 @@
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # CHASE H.Q. (1988)
 
@@ -119,7 +119,7 @@ The original ROM data is not modified.\
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # Special Criminal Investigation / S.C.I. (1989)
 
@@ -175,7 +175,7 @@ The original ROM data is not modified.\
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # Continental Circus (1987)
 
@@ -233,7 +233,7 @@ The original ROM data is not modified.\
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # Aqua Jack (1990)
 
@@ -292,7 +292,7 @@ The original ROM data is not modified.\
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a [Cyber Stick](https://www.micomsoft.co.jp/xe1aj-usb.html)!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # Racing Beat (1991)
 
@@ -353,7 +353,7 @@ The original ROM data is not modified.
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # Power Wheels / Double Axle (1991)
 
@@ -437,9 +437,9 @@ The original ROM data is not modified.
 > - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
 > - Try playing with a steering wheel controller!
 
-　　　
+　　　<!-- ******************************************************************** -->
 
-　　　
+　　　<!-- ******************************************************************** -->
 
 # Let's! TV Play Classic (2006)
 
