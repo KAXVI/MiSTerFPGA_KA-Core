@@ -340,7 +340,7 @@ The original ROM data is not modified.\
 　　<img src="docs\image\RB002.png" width="15%">
 
 > [!CAUTION]
-> The network controller is not implemented.\
+> - The network controller is not implemented.\
 > Please set Network to OFF in the DIP switch settings before playing (default: OFF).
 
 > [!NOTE]
