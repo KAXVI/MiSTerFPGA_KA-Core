@@ -354,6 +354,90 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 
 　　　
 
+# Power Wheels / Double Axle (1991)
+
+<img src="docs\image\DA01.png" width="30%"> <img src="docs\image\DA02.png" width="30%"> <img src="docs\image\DA03.png" width="30%">\
+<img src="docs\image\DA04.png" width="30%"> <img src="docs\image\DA05.png" width="30%"> <img src="docs\image\DA06.png" width="30%">
+
+| 集積回路 | プロセッサ | 内部処理 |
+|-|-|-|
+| メインCPU | 68000 16MHz | FX68K（FPGA内） |
+| サブCPU | 68000 166MHz | FX68K（FPGA内） |
+| サウンドCPU | Z80 4MHz | TV80（FPGA内） |
+| サウンドチップ | YM2610 8MHz | JT10（FPGA内） |
+
+- 道路、スプライト、背景、画面レイアウトは、FPGA内部のRTL回路によって処理されます。
+- MAMEのソースコードやレンダリングロジックは使用していません。
+
+## 機能
+
+ - DIPスイッチに対応
+ - CRTモニター出力に対応し、水平/垂直の位置調整が可能
+ - ガンマ補正とコントラスト補正に対応
+ - アナログコントローラーに対応
+ - Cyber Stickに対応
+ - ハイスコアの保存に対応
+ - 一部のUSBステアリングコントローラーに対応
+ - RTL回路によってアーケード版の色味を再現
+
+## サポート
+
+Power Wheels / Double Axle には、大きく２つのゲーム性を持つバリエーションが存在します。
+このコアは、どちらのバリエーションにも対応しています。
+
+以下の２つのバージョンは、周回・制限時間・ライバルとの競走が中心のゲームです。
+
+| Region | Setname |
+|-|-|
+| Power Wheels (Japan) | pwheelsj |
+| Double Axle (US, linked) | dblaxleul |
+
+<img src="docs\image\DA_PT01.png" width="30%"> <img src="docs\image\DA_DT01.png" width="30%">\
+<img src="docs\image\DA_PT02.png" width="30%"> <img src="docs\image\DA_DT02.png" width="30%">
+
+以下の３つのバージョンは、順位条件・賞金による車両強化などを備えた構成のゲームです。
+
+| Region | Setname |
+|-|-|
+| Double Axle (US, Rev 1) | dblaxle |
+| Double Axle (US, Rev 1, set 2) | dblaxleua |
+| Double Axle (US) | dblaxleu |
+
+<img src="docs\image\DA_DA01.png" width="30%"> <img src="docs\image\DA_DA02.png" width="30%">\
+<img src="docs\image\DA_DA03.png" width="30%"> <img src="docs\image\DA_DA04.png" width="30%">
+
+## ゲームサポート機能
+
+ - 現在のギア（HI/LOW）の画面表示\
+この機能を有効にすると、HUDのように表示されます。\
+この機能はOSDで設定できます（デフォルトはOFF）。\
+元のロムデータは改変しません。\
+　　<img src="docs\image\DA001.png" width="15%">
+ - ギアの自動変速機能\
+この機能を有効にすると、現在の速度に基づいてコアが自動的にLOWギアとHIギアを切り替えます。\
+この機能はOSDで設定できます（デフォルトはOFF＝手動）。\
+元のロムデータは改変しません。\
+　　<img src="docs\image\DA002.png" width="15%">
+ - オーディオ音量調節機能
+このゲームは元々、車のエンジン音や、障害物の破壊音の音量が非常に大きいゲームです。\
+この機能で、BGM・SE・ADPCMの各音量を4段階で調節できます。\
+この機能はOSDで設定できます。\
+元のロムデータは改変しません。
+
+> [!CAUTION]
+> - 実機振動モーター出力は未実装です。\
+> Vibration関連の Dip Switch は、ゲームのフラグは立ちますが、ゲームコントローラーにはフィードバックされません（デフォルトはOFF）。
+> - 通信コントローラーは未実装です。\
+> 'Double Axle (US, linked)'と'Power Wheels (Japan)'では、Dip Switch の Network は OFF で遊んでください（デフォルトはOFF）。\
+> ON の状態で起動すると、アーケード版の設計的に、通信コントローラーにアクセスし続けて、黒い画面で停止した状態になります。
+
+> [!NOTE]
+> Recommended way to play :
+> - CRTモニターでプレイする際に、ガンマ補正を0.80、コントラスト補正を1.10に設定すると、オリジナルのアーケード筐体でプレイしているような体験を再現できます！
+> - ぜひステアリングコントローラーで遊んでください！
+
+　　　
+
 　　　
 
 # Let's! TV Play Classic (2006)
