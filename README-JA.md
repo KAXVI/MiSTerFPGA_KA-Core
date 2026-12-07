@@ -14,6 +14,7 @@
 - [Continental Circus](#continental-circus-1987)
 - [Aqua Jack](#aqua-jack-1990)
 - [Racing Beat](#racing-beat-1991)
+- [Power Wheels / Double Axle](#power-wheels--double-axle-1991)
 
 > [!IMPORTANT]
 > I love Taito. I love Namco.
@@ -382,7 +383,7 @@ Mameなどのエミュレーターでは、色味に補正をかけるカスタ�
 
 ## サポート
 
-Power Wheels / Double Axle には、大きく２つのゲーム性を持つバリエーションが存在します。
+Power Wheels / Double Axle には、大きく２つのゲーム性を持つバリエーションが存在します。\
 このコアは、どちらのバリエーションにも対応しています。
 
 以下の２つのバージョンは、周回・制限時間・ライバルとの競走が中心のゲームです。
