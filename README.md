@@ -16,7 +16,7 @@
 - [Racing Beat](#racing-beat-1991)
 
 > [!IMPORTANT]
-> I made this because I wanted to play a remixed version of KiKi KaiKai on a CRT monitor.
+> I love Taito. I love Namco.
 
 - [Let's! TV Play Classic](#lets-tv-play-classic-2006)
 
@@ -340,8 +340,8 @@ The original ROM data is not modified.\
 　　<img src="docs\image\RB002.png" width="15%">
 
 > [!CAUTION]
-> The communication controller is not implemented.\
-> Please set Network to OFF in the DIP switch settings before playing.
+> The network controller is not implemented.\
+> Please set Network to OFF in the DIP switch settings before playing (default: OFF).
 
 > [!NOTE]
 > Recommended way to play
