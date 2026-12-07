@@ -338,6 +338,10 @@ When enabled, the core automatically switches between LOW and HI gears based on 
 This feature can be configured in the OSD (default: OFF, manual shifting).\
 The original ROM data is not modified.\
 　　<img src="docs\image\RB002.png" width="15%">
+ - Color correction for specific on-screen elements\
+This feature adjusts the colors of some text and other elements that were difficult to see in the arcade version's RGB output, making them easier to read.\
+This feature can be configured in the OSD (default: original arcade colors).\
+The original ROM data is not modified.
 
 > [!CAUTION]
 > - The network controller is not implemented.\
