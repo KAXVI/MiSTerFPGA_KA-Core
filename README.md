@@ -14,6 +14,7 @@
 - [Continental Circus](#continental-circus-1987)
 - [Aqua Jack](#aqua-jack-1990)
 - [Racing Beat](#racing-beat-1991)
+- [Power Wheels / Double Axle](#power-wheels--double-axle-1991)
 
 > [!IMPORTANT]
 > I love Taito. I love Namco.
@@ -346,6 +347,90 @@ The original ROM data is not modified.
 > [!CAUTION]
 > - The network controller is not implemented.\
 > Please set Network to OFF in the DIP switch settings before playing (default: OFF).
+
+> [!NOTE]
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a steering wheel controller!
+
+　　　
+
+# Power Wheels / Double Axle (1991)
+
+<img src="docs\image\DA01.png" width="30%"> <img src="docs\image\DA02.png" width="30%"> <img src="docs\image\DA03.png" width="30%">\
+<img src="docs\image\DA04.png" width="30%"> <img src="docs\image\DA05.png" width="30%"> <img src="docs\image\DA06.png" width="30%">
+
+| Component | Processor / Chip | Implementation |
+|-|-|-|
+| Main CPU | 68000 16MHz | FX68K (in FPGA) |
+| Sub CPU | 68000 16MHz | FX68K (in FPGA) |
+| Sound CPU | Z80 4MHz | TV80 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
+
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
+- No MAME source code or rendering logic is used.
+
+## Features
+
+ - DIP switch support
+ - CRT monitor output with horizontal and vertical position adjustment
+ - Gamma and contrast correction
+ - Analog controller support
+ - Cyber Stick support
+ - High score saving
+ - Support for select USB steering wheel controllers
+ - Arcade colors reproduced by RTL circuitry
+
+## Supported Versions
+
+Power Wheels / Double Axle has two main variations with different gameplay styles./
+This core supports both variations.
+
+The following two versions focus on completing laps, racing against the clock, and competing against rivals.
+
+| Region | Setname |
+|-|-|
+| Double Axle (US, linked) | dblaxleul |
+| Power Wheels (Japan) | pwheelsj |
+
+<img src="docs\image\DA_PT01.png" width="30%"> <img src="docs\image\DA_DT01.png" width="30%">\
+<img src="docs\image\DA_PT02.png" width="30%"> <img src="docs\image\DA_DT02.png" width="30%">
+
+The following three versions feature finishing-position requirements, vehicle upgrades purchased with prize money, and other gameplay elements.
+
+| Region | Setname |
+|-|-|
+| Double Axle (US, Rev 1) | dblaxle |
+| Double Axle (US, Rev 1, set 2) | dblaxleua |
+| Double Axle (US) | dblaxleu |
+
+<img src="docs\image\DA_DA01.png" width="30%"> <img src="docs\image\DA_DA02.png" width="30%">\
+<img src="docs\image\DA_DA03.png" width="30%"> <img src="docs\image\DA_DA04.png" width="30%">
+
+## Game Support Features
+
+ - On-screen display of the current gear (HI/LOW)\
+When enabled, this feature displays the current gear as a HUD overlay.\
+This feature can be configured in the OSD (default: OFF).\
+The original ROM data is not modified.\
+　　<img src="docs\image\DA001.png" width="15%">
+ - Automatic gear shifting\
+When enabled, the core automatically switches between LOW and HI gears based on the current speed.\
+This feature can be configured in the OSD (default: OFF, manual shifting).\
+The original ROM data is not modified.\
+　　<img src="docs\image\DA002.png" width="15%">
+ - Audio volume adjustment\
+This game originally has very loud engine sounds and obstacle destruction sounds.\
+This feature allows the BGM, sound effects, and ADPCM volumes to each be adjusted to four levels.\
+This feature can be configured in the OSD.\
+The original ROM data is not modified.
+
+> [!CAUTION]
+> - Output for the original cabinet's vibration motor is not implemented.\
+> The Vibration-related DIP switch settings affect the in-game flags, but no feedback is sent to the game controller (default: OFF).
+> - The network controller is not implemented.\
+> When playing 'Double Axle (US, linked)' or 'Power Wheels (Japan)', please set Network to OFF in the DIP switch settings (default: OFF).\
+> If the game is started with this setting ON, the original arcade design causes it to keep trying to access the network controller, leaving the game stuck on a black screen.
 
 > [!NOTE]
 > Recommended way to play
