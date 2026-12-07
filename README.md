@@ -390,8 +390,8 @@ The following two versions focus on completing laps, racing against the clock, a
 
 | Region | Setname |
 |-|-|
-| Double Axle (US, linked) | dblaxleul |
 | Power Wheels (Japan) | pwheelsj |
+| Double Axle (US, linked) | dblaxleul |
 
 <img src="docs\image\DA_PT01.png" width="30%"> <img src="docs\image\DA_DT01.png" width="30%">\
 <img src="docs\image\DA_PT02.png" width="30%"> <img src="docs\image\DA_DT02.png" width="30%">
