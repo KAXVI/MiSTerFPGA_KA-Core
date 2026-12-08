@@ -365,7 +365,7 @@ The original ROM data is not modified.
 | Main CPU | 68000 16MHz | FX68K (in FPGA) |
 | Sub CPU | 68000 16MHz | FX68K (in FPGA) |
 | Sound CPU | Z80 4MHz | TV80 (in FPGA) |
-| Sound chip | YM2610 8MHz | JT10 (in FPGA) |
+| Sound chip | YM2610 8MHz | JT10/JT12/JT49 (in FPGA) |
 
 - Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
 - No MAME source code or rendering logic is used.
