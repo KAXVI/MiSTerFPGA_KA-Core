@@ -8,18 +8,18 @@
 > [!IMPORTANT]
 > I love Taito Z.
 
-- [NIGHT STRIKER](#night-striker-1989)
-- [CHASE H.Q.](#chase-hq-1988)
-- [Special Criminal Investigation / S.C.I.](#special-criminal-investigation--sci-1989)
-- [Continental Circus](#continental-circus-1987)
-- [Aqua Jack](#aqua-jack-1990)
-- [Racing Beat](#racing-beat-1991)
-- [Power Wheels / Double Axle](#power-wheels--double-axle-1991)
+- [NIGHT STRIKER (1989)](#night-striker-1989)
+- [CHASE H.Q. (1988)](#chase-hq-1988)
+- [Special Criminal Investigation / S.C.I. (1989)](#special-criminal-investigation--sci-1989)
+- [Continental Circus (1987)](#continental-circus-1987)
+- [Aqua Jack (1990)](#aqua-jack-1990)
+- [Racing Beat (1991)](#racing-beat-1991)
+- [Power Wheels / Double Axle (1991)](#power-wheels--double-axle-1991)
 
 > [!IMPORTANT]
 > I love Taito. I love Namco.
 
-- [Let's! TV Play Classic](#lets-tv-play-classic-2006)
+- [Let's! TV Play Classic (2006)](#lets-tv-play-classic-2006)
 
 　　　<!-- ******************************************************************** -->
 
