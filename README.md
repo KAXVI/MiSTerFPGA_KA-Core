@@ -383,7 +383,7 @@ The original ROM data is not modified.
 
 ## Supported Versions
 
-Power Wheels / Double Axle has two main variations with different gameplay styles./
+Power Wheels / Double Axle has two main variations with different gameplay styles.\
 This core supports both variations.
 
 The following two versions focus on completing laps, racing against the clock, and competing against rivals.
