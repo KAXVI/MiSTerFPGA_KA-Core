@@ -393,8 +393,8 @@ Power Wheels / Double Axle には、大きく２つのゲーム性を持つバ�
 | Power Wheels (Japan) | pwheelsj |
 | Double Axle (US, linked) | dblaxleul |
 
-<img src="docs\image\DA_PT01.png" width="30%"> <img src="docs\image\DA_DT01.png" width="30%">\
-<img src="docs\image\DA_PT02.png" width="30%"> <img src="docs\image\DA_DT02.png" width="30%">
+<img src="docs\image\DA_PT01.png" width="35%"> <img src="docs\image\DA_PT02.png" width="35%">\
+<img src="docs\image\DA_DT01.png" width="35%"> <img src="docs\image\DA_DT02.png" width="35%">
 
 以下の３つのバージョンは、順位条件・賞金による車両強化などを備えた構成のゲームです。
 
@@ -404,8 +404,8 @@ Power Wheels / Double Axle には、大きく２つのゲーム性を持つバ�
 | Double Axle (US, Rev 1, set 2) | dblaxleua |
 | Double Axle (US) | dblaxleu |
 
-<img src="docs\image\DA_DA01.png" width="30%"> <img src="docs\image\DA_DA02.png" width="30%">\
-<img src="docs\image\DA_DA03.png" width="30%"> <img src="docs\image\DA_DA04.png" width="30%">
+<img src="docs\image\DA_DA01.png" width="35%"> <img src="docs\image\DA_DA02.png" width="35%">\
+<img src="docs\image\DA_DA03.png" width="35%"> <img src="docs\image\DA_DA04.png" width="35%">
 
 ## ゲームサポート機能
 
