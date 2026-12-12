@@ -17,6 +17,11 @@
 - [Power Wheels / Double Axle (1991)](#power-wheels--double-axle-1991)
 
 > [!IMPORTANT]
+> I love Taito's Racing game.
+
+- [Ground Effects / Super Ground Effects (1992)](#power-wheels--double-axle-1991)
+
+> [!IMPORTANT]
 > I love Taito. I love Namco.
 
 - [Let's! TV Play Classic (2006)](#lets-tv-play-classic-2006)
@@ -431,6 +436,63 @@ Power Wheels / Double Axle には、大きく２つのゲーム性を持つバ�
 > - 通信コントローラーは未実装です。\
 > 'Double Axle (US, linked)'と'Power Wheels (Japan)'では、Dip Switch の Network は OFF で遊んでください（デフォルトはOFF）。\
 > ON の状態で起動すると、アーケード版の設計的に、通信コントローラーにアクセスし続けて、黒い画面で停止した状態になります。
+
+> [!NOTE]
+> 推奨するプレイ方法
+> - CRTモニターでプレイする際に、ガンマ補正を0.80、コントラスト補正を1.10に設定すると、オリジナルのアーケード筐体でプレイしているような体験を再現できます！
+> - ぜひステアリングコントローラーで遊んでください！
+
+　　　<!-- ******************************************************************** -->
+
+　　　<!-- ******************************************************************** -->
+
+# Ground Effects / Super Ground Effects (1992)
+
+<img src="docs\image\GET01.png" width="45%"> <img src="docs\image\GET02.png" width="45%">
+
+<img src="docs\image\GEE01.png" width="30%"> <img src="docs\image\GEE02.png" width="30%"> <img src="docs\image\GEE03.png" width="30%">\
+<img src="docs\image\GE01.png" width="30%"> <img src="docs\image\GE02.png" width="30%"> <img src="docs\image\GE03.png" width="30%">\
+<img src="docs\image\GE04.png" width="30%"> <img src="docs\image\GE05.png" width="30%"> <img src="docs\image\GE06.png" width="30%">
+
+Ground Effects / Super Ground Effects は、1992年に稼働したF1をモチーフとしたアーケードのレースゲームです。\
+時代がポリゴンに移行する直前、スプライト描画による3Dレースゲームとして完成された、究極のレースゲームの一本と言えるでしょう。\
+また、当時F1を中継放送していたフジテレビとも提携し、日本人にはF1のテーマ曲としても名高い、T-SQUAREの名曲「TRUTH」が流れるのも特徴のひとつです。
+
+| 集積回路 | プロセッサ | 内部処理 |
+|-|-|-|
+| メインCPU | 	68EC020 / 20MHz STEP基準 | TG68KdotC / 68020モード（FPGA内） |
+| サウンドCPU | 68000 / 16MHz STEP基準 | TG68KdotC/ 68000モード（FPGA内） |
+| サウンドチップ | ES5505 / 16MHz | 	独自OTIS RTL（FPGA内） |
+| サウンドDSP | ES5510 / 106MHz | 		独自ESP RTL（FPGA内） |
+
+- 道路、スプライト、背景、画面レイアウトは、FPGA内部のRTL回路によって処理されます。
+- MAMEのソースコードやレンダリングロジックは使用していません。
+
+## 機能
+
+ - サービスモードに対応
+ - CRTモニター出力に対応し、水平/垂直の位置調整が可能
+ - ガンマ補正とコントラスト補正に対応
+ - アナログコントローラーに対応
+ - Cyber Stickに対応
+ - ハイスコアの保存に対応
+ - 一部のUSBステアリングコントローラーに対応
+ - RTL回路によってアーケード版の色味を再現
+
+## サポート
+
+| Region | Setname |
+|-|-|
+| Ground Effects (Japan) | groundfx |
+
+- Ground Effects と Super Ground Effects の違いは、筐体の差によるもので、ゲーム性自体に大きな変更はありません。
+サービスモードから切り替えることができます。
+
+> [!CAUTION]
+> - このコアは、MiSTerFPGAのSDRAMが128MB必要です。それ以下の場合は起動しません。\
+> また、メモリの展開に起動時に眺めのLoadin時間がかかります。
+> - 通信コントローラーは未実装です。\
+> ON の状態で起動しても、接続せずにシングルプレイとして起動するため、プレイには支障ありません。
 
 > [!NOTE]
 > 推奨するプレイ方法
