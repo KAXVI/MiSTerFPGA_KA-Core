@@ -17,6 +17,11 @@
 - [Power Wheels / Double Axle (1991)](#power-wheels--double-axle-1991)
 
 > [!IMPORTANT]
+> I love Taito's Racing game.
+
+- [Ground Effects / Super Ground Effects (1992)](#ground-effects--super-ground-effects-1992)
+
+> [!IMPORTANT]
 > I love Taito. I love Namco.
 
 - [Let's! TV Play Classic (2006)](#lets-tv-play-classic-2006)
