@@ -14,7 +14,7 @@
 - [Continental Circus (1987)](#continental-circus-1987)
 - [Aqua Jack (1990)](#aqua-jack-1990)
 - [Racing Beat (1991)](#racing-beat-1991)
-- [Power Wheels / Double Axle (1991)](#power-wheels--double-axle-1991)
+- [Power Wheels / Double Axle (1991)](#ground-effects--super-ground-effects-1992)
 
 > [!IMPORTANT]
 > I love Taito's Racing game.
@@ -450,13 +450,13 @@ Power Wheels / Double Axle には、大きく２つのゲーム性を持つバ�
 
 <img src="docs\image\GET01.png" width="45%"> <img src="docs\image\GET02.png" width="45%">
 
-<img src="docs\image\GEE01.png" width="30%"> <img src="docs\image\GEE02.png" width="30%"> <img src="docs\image\GEE03.png" width="30%">\
-<img src="docs\image\GE01.png" width="30%"> <img src="docs\image\GE02.png" width="30%"> <img src="docs\image\GE03.png" width="30%">\
-<img src="docs\image\GE04.png" width="30%"> <img src="docs\image\GE05.png" width="30%"> <img src="docs\image\GE06.png" width="30%">
-
 Ground Effects / Super Ground Effects は、1992年に稼働したF1をモチーフとしたアーケードのレースゲームです。\
 時代がポリゴンに移行する直前、スプライト描画による3Dレースゲームとして完成された、究極のレースゲームの一本と言えるでしょう。\
 また、当時F1を中継放送していたフジテレビとも提携し、日本人にはF1のテーマ曲としても名高い、T-SQUAREの名曲「TRUTH」が流れるのも特徴のひとつです。
+
+<img src="docs\image\GEE01.png" width="30%"> <img src="docs\image\GEE02.png" width="30%"> <img src="docs\image\GEE03.png" width="30%">\
+<img src="docs\image\GE01.png" width="30%"> <img src="docs\image\GE02.png" width="30%"> <img src="docs\image\GE03.png" width="30%">\
+<img src="docs\image\GE04.png" width="30%"> <img src="docs\image\GE05.png" width="30%"> <img src="docs\image\GE06.png" width="30%">
 
 | 集積回路 | プロセッサ | 内部処理 |
 |-|-|-|
@@ -489,8 +489,8 @@ Ground Effects / Super Ground Effects は、1992年に稼働したF1をモチー
 サービスモードから切り替えることができます。
 
 > [!CAUTION]
-> - このコアは、MiSTerFPGAのSDRAMが128MB必要です。それ以下の場合は起動しません。\
-> また、メモリの展開に起動時に眺めのLoadin時間がかかります。
+> - このコアは、MiSTerFPGAのSDRAMが128MB必要です。128MB未満の場合は起動しません。\
+> また、メモリの展開のため、起動時に長めのLoadin時間がかかります。
 > - 通信コントローラーは未実装です。\
 > ON の状態で起動しても、接続せずにシングルプレイとして起動するため、プレイには支障ありません。
 
