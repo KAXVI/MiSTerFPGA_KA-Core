@@ -441,6 +441,63 @@ The original ROM data is not modified.
 
 　　　<!-- ******************************************************************** -->
 
+# Ground Effects / Super Ground Effects (1992)
+
+<img src="docs\image\GET01.png" width="45%"> <img src="docs\image\GET02.png" width="45%">
+
+Ground Effects / Super Ground Effects is a Formula One-themed arcade racing game released in 1992.\
+Released just before the industry transitioned to polygons, it can be considered one of the ultimate sprite-based 3D racing games.\
+Through a partnership with Fuji TV, which broadcast Formula One at the time, the game also features T-SQUARE's classic "TRUTH", widely known in Japan as the Formula One theme.
+
+<img src="docs\image\GEE01.png" width="30%"> <img src="docs\image\GEE02.png" width="30%"> <img src="docs\image\GEE03.png" width="30%">\
+<img src="docs\image\GE01.png" width="30%"> <img src="docs\image\GE02.png" width="30%"> <img src="docs\image\GE03.png" width="30%">\
+<img src="docs\image\GE04.png" width="30%"> <img src="docs\image\GE05.png" width="30%"> <img src="docs\image\GE06.png" width="30%">
+
+| Component | Processor / Chip | Implementation |
+|-|-|-|
+| Main CPU | 68EC020 / 20MHz STEP-based timing | TG68KdotC / 68020 mode (in FPGA) |
+| Sound CPU | 68000 / 16MHz STEP-based timing | TG68KdotC / 68000 mode (in FPGA) |
+| Sound chip | ES5505 / 16MHz | Custom OTIS RTL (in FPGA) |
+| Sound DSP | ES5510 / 106MHz | Custom ESP RTL (in FPGA) |
+
+- Roads, sprites, backgrounds, and screen layout are handled by RTL circuitry within the FPGA.
+- No MAME source code or rendering logic is used.
+
+## Features
+
+ - Service mode support
+ - CRT monitor output with horizontal and vertical position adjustment
+ - Gamma and contrast correction
+ - Analog controller support
+ - Cyber Stick support
+ - High score saving
+ - Support for select USB steering wheel controllers
+ - Arcade colors reproduced by RTL circuitry
+
+## Supported Versions
+
+| Region | Setname |
+|-|-|
+| Ground Effects (Japan) | groundfx |
+
+- Ground Effects and Super Ground Effects differ in their cabinet configurations, with no major changes to the gameplay itself.
+You can switch between them in service mode.
+
+> [!CAUTION]
+> - This core requires 128MB of SDRAM on MiSTerFPGA. It will not start with less than 128MB.\
+> Loading also takes longer at startup while memory data is unpacked.
+> - The communication controller is not implemented.\
+> Even with this setting ON, the game starts in single-player mode without connecting, so gameplay is not affected.
+
+> [!NOTE]
+> Recommended way to play
+> - When playing on a CRT monitor, set gamma correction to 0.80 and contrast correction to 1.10 to recreate the experience of playing on an original arcade cabinet!
+> - Try playing with a steering wheel controller!
+
+　　　<!-- ******************************************************************** -->
+
+　　　<!-- ******************************************************************** -->
+
 # Let's! TV Play Classic (2006)
 
 Bandai's Let's! TV Play Classic is a series of plug-and-play game consoles released in Japan in 2006 that connect directly to a TV.\
