@@ -14,12 +14,12 @@
 - [Continental Circus (1987)](#continental-circus-1987)
 - [Aqua Jack (1990)](#aqua-jack-1990)
 - [Racing Beat (1991)](#racing-beat-1991)
-- [Power Wheels / Double Axle (1991)](#ground-effects--super-ground-effects-1992)
+- [Power Wheels / Double Axle (1991)](#power-wheels--double-axle-1991)
 
 > [!IMPORTANT]
 > I love Taito's Racing game.
 
-- [Ground Effects / Super Ground Effects (1992)](#power-wheels--double-axle-1991)
+- [Ground Effects / Super Ground Effects (1992)](#ground-effects--super-ground-effects-1992)
 
 > [!IMPORTANT]
 > I love Taito. I love Namco.
